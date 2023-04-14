@@ -3,7 +3,9 @@
 - Mise en place (@import ..)
  
 - Variables : 
- Couleurs
+ 
+***
+Couleurs
  Variables pour la boucle
 
 - Mixins : 
