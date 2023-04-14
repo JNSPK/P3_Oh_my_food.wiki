@@ -7,7 +7,7 @@
  > Variables pour la boucle
 
 - Mixins : 
- > Media queries (@if, @content ..)
+ > Media queries (@if, @content ..);
  > Groupement d'instructions
 
 - Boucles pour animations
